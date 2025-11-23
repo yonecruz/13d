@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diario Secreto: Desbloquea el Recuerdo</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .game-container {
+            padding: 50px 20px;
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+            background-color: var(--color-background);
+            color: var(--color-text);
+            min-height: 90vh;
+        }
+        .lock-box {
+            background-color: #210d0d; /* Rojo oscuro */
+            border: 3px solid var(--color-link);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(141, 8, 1, 0.7);
+            margin-top: 30px;
+        }
+        #key-input {
+            padding: 12px;
+            font-size: 1.2rem;
+            border: 2px solid var(--color-accent);
+            border-radius: 5px;
+            text-align: center;
+            margin-bottom: 20px;
+            width: 80%;
+            background-color: #0d1321;
+            color: var(--color-text);
+        }
+        #unlock-btn {
+            background-color: var(--color-primary);
+            color: var(--color-secondary);
+            padding: 12px 25px;
+            font-size: 1.2rem;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        #unlock-btn:hover { background-color: var(--color-link); }
+
+        #secret-content {
+            margin-top: 30px;
+            background-color: var(--color-link);
+            color: var(--color-background);
+            padding: 30px;
+            border-radius: 8px;
+            font-size: 1.4rem;
+            font-style: italic;
+            border: 3px dashed var(--color-primary);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="game-container">
+        <h1 class="album-title" style="color: var(--color-link); font-size: 3rem;">Diario Secreto 🗝️</h1>
+        <p style="font-size: 1.2rem;">Solo la palabra clave de nuestro amor puede abrir este cofre.</p>
+        
+        <div class="lock-box">
+            <input type="text" id="key-input" placeholder="Ingresa la Palabra Clave" autocomplete="off">
+            <button id="unlock-btn">Desbloquear Recuerdo</button>
+            <div id="result-message" style="margin-top: 15px; color: var(--color-accent);"></div>
+            <div id="secret-content" class="hidden">
+                "¡ACERTASTE! Eres tan increíble. Como recompensa, tu última misión: ¡Mírame y sonríe, porque vales más que todos los tesoros del mundo! ¡Te amo!"
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const input = document.getElementById('key-input');
+            const unlockBtn = document.getElementById('unlock-btn');
+            const secretContent = document.getElementById('secret-content');
+            const resultMessage = document.getElementById('result-message');
+            
+            // **DEFINE AQUÍ LA PALABRA CLAVE SECRETA**
+            const secretKey = "echamelaenlacara".toLowerCase().trim();
+
+            unlockBtn.addEventListener('click', () => {
+                const guess = input.value.toLowerCase().trim();
+                
+                if (guess === secretKey) {
+                    secretContent.classList.remove('hidden');
+                    resultMessage.textContent = '¡Clave Correcta! El corazón se ha abierto.';
+                    input.style.display = 'none';
+                    unlockBtn.style.display = 'none';
+                } else {
+                    resultMessage.textContent = 'Clave incorrecta. ¡Intenta de nuevo!';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

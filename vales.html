@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tus Regalos Digitales</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        .vales-container {
+            padding: 50px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .vale-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+        .vale-card {
+            background-color: #fff9e6; /* Amarillo suave */
+            border: 5px solid var(--color-primary);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 5px 5px 0px var(--color-accent);
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+        .vale-card:hover {
+            transform: scale(1.03) rotate(-1deg);
+        }
+        .vale-card h3 {
+            font-size: 2rem;
+            color: var(--color-accent);
+            margin-top: 0;
+        }
+        .vale-card p {
+            font-family: 'Merriweather', serif;
+            font-size: 1.1rem;
+            color: var(--color-text);
+        }
+        .vale-card .icon {
+            font-size: 3rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+        @media (max-width: 768px) {
+            .vale-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="vales-page-body">
+
+    <div class="vales-container">
+        <h1 class="title-ghibli" style="font-size: 3rem;">Tus Regalos Digitales 🎁</h1>
+        <p>Estos son regalos especiales que puedes canjear cuando quieras. ¡Solo tienes que decírmelo!</p>
+
+        <div class="vale-grid">
+            
+            <div class="vale-card" onclick="alert('¡Canjeaste tu vale! Prepara las mantas, elige la serie, y el chef [TU NOMBRE] preparará los snacks.')">
+                <span class="icon">🎬</span>
+                <h3>Vale por Maratón VIP</h3>
+                <p>Una noche completa de películas o series a tu elección. Cero interrupciones, con servicio de snacks y bebidas ilimitado.</p>
+            </div>
+
+            <div class="vale-card" onclick="alert('¡El spa en casa está abierto! El masajista [TU NOMBRE] está listo para ayudarte a relajarte.')">
+                <span class="icon">💆‍♀️</span>
+                <h3>Vale por Masaje Relajante</h3>
+                <p>30 minutos de masaje de hombros y cuello para olvidar el estrés. ¡Incluye música suave y aceites esenciales!</p>
+            </div>
+
+            <div class="vale-card" onclick="alert('¡Canjeaste el vale! Despiértame un minuto antes y tu desayuno favorito aparecerá mágicamente en la cama.')">
+                <span class="icon">🥞</span>
+                <h3>Vale por Desayuno a la Cama</h3>
+                <p>Tu desayuno favorito, hecho con amor, servido sin que tengas que mover un dedo. ¡Dormirás hasta tarde!</p>
+            </div>
+
+            <div class="vale-card" onclick="alert('¡Canjeado! Tienes derecho a anular una discusión, elegir una comida de forma unilateral, o cambiar un plan sin reproches.')">
+                <span class="icon">👑</span>
+                <h3>Vale Comodín (Wildcard)</h3>
+                <p>Úsalo para elegir un plan, decidir la cena o ganar una discusión *sin pelear* una vez.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

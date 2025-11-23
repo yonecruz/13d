@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensaje Personal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        .message-container {
+            padding: 50px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .photo-card {
+            position: relative;
+            width: 300px;
+            height: 400px;
+            margin: 40px auto 20px;
+            border: 8px solid var(--color-primary);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            overflow: hidden;
+            border-radius: 5px;
+            transition: transform 0.3s;
+        }
+        .my-photo {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .dedication-box {
+            background-color: var(--color-accent);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+            box-shadow: 0 4px 10px rgba(239, 68, 68, 0.4);
+        }
+        .dedication-box p {
+            font-family: 'Merriweather', serif;
+            font-size: 1.2rem;
+            font-style: italic;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="message-container">
+        <h1 class="title-modern" style="color: var(--color-primary);">Un Mensaje Solo para Ti</h1>
+        
+        <div class="photo-card">
+            <img src="tu_foto.jpg" alt="Tu foto sonriendo" class="my-photo">
+        </div>
+
+        <div class="dedication-box">
+            <p>
+                "Mi amor, cada vez que mires esta foto, recuerda lo mucho que te amo y lo orgullosa que estoy de ser tuya. Gracias por ser mi persona. ¡Feliz día! ❤️"
+            </p>
+        </div>
+        <p style="margin-top: 30px; font-weight: bold;">- [Tu Nombre]</p>
+    </div>
+
+</body>
+</html>

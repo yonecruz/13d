@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para [NOMBRE DE ÉL] - Nuestro Spider-Verse Final</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&family=Special+Elite&family=Georgia:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="scene intro-scene">
+        <h1 class="album-title">Nuestro Spider-Verse</h1>
+        <p class="subtitle" style="font-size: 1.5rem; color: var(--color-text);">Mi álbum interactivo final. (Para [NOMBRE DE ÉL])</p>
+        <button id="enter-button" aria-label="Iniciar álbum">
+            <span class="tree-icon">❤️</span> Deslizar la Telaraña
+        </button>
+    </header>
+
+    <main id="main-content" class="hidden">
+
+        <nav class="app-nav">
+            <a href="#carta-principal">Mi Carta 📜</a>
+            <a href="el.html" target="_blank">Todo sobre Él ✨</a> 
+            <a href="#mi-mensaje">Mi Mensaje 📸</a>
+            <a href="#momentos">Momentos 💖</a>
+            <a href="cancion.html" target="_blank">Nuestra Canción 🎶</a>
+            <a href="regalos.html" target="_blank">Mis Regalos 🎁</a>
+            <a href="juego.html" target="_blank">Diario Secreto 🗝️</a> 
+        </nav>
+
+        <section id="carta-principal" class="scene message-scene" style="background-color: var(--color-background);">
+            <h2 style="color: var(--color-link);">El Pergamino Secreto</h2>
+            <div class="scroll-container" style="background-color: #210d0d; border: 3px solid var(--color-primary);">
+                <p id="typed-message" class="typed-text" style="color: var(--color-secondary);"></p>
+                <p class="signature" style="color: var(--color-accent);">- Con todo mi amor, [TU NOMBRE]</p>
+            </div>
+        </section>
+
+        <section id="mi-mensaje" class="scene photo-message-scene" style="background-color: #0d1321;">
+            <h2 style="color: var(--color-link);">Un Recuerdo de Mí</h2>
+            <div class="photo-message-box">
+                <img src="mi_foto_personal.jpg" alt="Foto personal de la creadora del álbum" class="my-photo">
+                <div class="message-bubble">
+                    <p>
+                        "Hola, mi vida. Quería que vieras mi cara mientras lees esto. ¡Estoy aquí, sonriéndote! Mi mayor deseo es verte tan feliz hoy como me haces sentir a mí todos los días. Eres mi persona favorita, y no hay Spider-Verse sin ti. **¡Te adoro con todo mi corazón!**"
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="momentos" class="scene moments-scene" style="background-color: var(--color-background);">
+            <h2 style="color: var(--color-accent);">Nuestros 3 Momentos Favoritos</h2>
+            <p style="color: var(--color-text);">Pequeños fragmentos de nuestro propio Spider-Verse que guardo en mi corazón.</p>
+            
+            <div class="moments-grid">
+                <div class="moment-card">
+                    <img src="momento_1.jpg" alt="Primer Momento" class="moment-img">
+                    <h3 style="color: var(--color-link);">El Inicio Mágico 🎆</h3>
+                    <p style="color: var(--color-text);">Nunca olvidaré [Lugar y Fecha] cuando supe que eras diferente. Fue el inicio de nuestra historia.</p>
+                </div>
+                <div class="moment-card">
+                    <img src="momento_2.jpg" alt="Segundo Momento" class="moment-img">
+                    <h3 style="color: var(--color-link);">Nuestra Escapada Secreta 🚗</h3>
+                    <p style="color: var(--color-text);">Esa vez que fuimos a [Lugar] y [Anécdota divertida]. Me encanta ser tu compañera de aventuras.</p>
+                </div>
+                <div class="moment-card">
+                    <img src="momento_3.jpg" alt="Tercer Momento" class="moment-img">
+                    <h3 style="color: var(--color-link);">Mi Paz Incondicional 🫂</h3>
+                    <p style="color: var(--color-text);">El día que [Momento de apoyo emocional] y me recordaste que somos un equipo. Eres mi ancla.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="scene" style="padding-bottom: 80px; background-color: var(--color-primary);">
+            <h2 class="album-title" style="font-size: 3rem; color: var(--color-secondary);">¡Feliz Cumpleaños!</h2>
+            <p class="wish-text" style="max-width: 600px; font-size: 1.5rem; color: var(--color-text);">
+                Mi amor, gracias por todo. ¡Ahora, ve al menú de navegación para descubrir **TODAS** las sorpresas finales!
+            </p>
+            <span class="wish-icon" style="font-size: 5rem; color: var(--color-link);">🎂</span>
+        </section>
+
+        <footer>
+            <p>Hecho con amor, telarañas y mi corazón. ❤️</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
